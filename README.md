@@ -27,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/992501030198-coder/LeetCode/tree/master/0785-is-graph-bipartite) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/992501030198-coder/LeetCode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/992501030198-coder/LeetCode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
