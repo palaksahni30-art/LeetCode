@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/palaksahni30-art/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0001-two-sum](https://github.com/992501030198-coder/LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/992501030198-coder/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/992501030198-coder/LeetCode/tree/master/0011-container-with-most-water) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/palaksahni30-art/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0011-container-with-most-water](https://github.com/992501030198-coder/LeetCode/tree/master/0011-container-with-most-water) |
 ## Greedy
 |  |
