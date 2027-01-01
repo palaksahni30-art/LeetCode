@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/palaksahni30-art/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/palaksahni30-art/LeetCode/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/palaksahni30-art/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0001-two-sum](https://github.com/992501030198-coder/LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/992501030198-coder/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/992501030198-coder/LeetCode/tree/master/0011-container-with-most-water) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/palaksahni30-art/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0004-median-of-two-sorted-arrays](https://github.com/992501030198-coder/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 ## Divide and Conquer
 |  |
